@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/bsmg/BSIPA-MetadataFileSchema/master/Schema.json",
   "id": "Greetings",
   "name": "Greetings",
-  "author": "Sirspam",
+  "author": "Taffeeko",
   "version": "0.5.1",
   "description": "A Beat Saber mod for playing a video on the game's start up, exit or on demand",
   "gameVersion": "1.31.0",
@@ -16,6 +16,6 @@
     "SongCore"
   ],
   "links": {
-    "project-home": "https://github.com/Sirspam/Greetings"
+    "project-home": "https://github.com/Taffeeko/Greetings"
   }
 }
