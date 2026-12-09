@@ -166,4 +166,8 @@
         </PackageReference>
         <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.1" PrivateAssets="all" />
     </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Video\" />
+    </ItemGroup>
 </Project>
