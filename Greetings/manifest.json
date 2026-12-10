@@ -3,7 +3,7 @@
   "id": "Greetings",
   "name": "Greetings",
   "author": "Taffeeko",
-  "version": "0.5.1",
+  "version": "0.5.1+modpack.1",
   "description": "A Beat Saber mod for playing a video on the game's start up, exit or on demand",
   "gameVersion": "1.47.0",
   "icon": "Greetings.Resources.Greetings.png",
